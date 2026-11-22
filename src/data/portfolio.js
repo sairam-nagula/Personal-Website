@@ -57,6 +57,13 @@ export const projects = [
     link: 'https://github.com/sairam-nagula',
   },
   {
+    title: 'Twitter Options-Flow Trader',
+    year: '2026',
+    text: 'Reads unusual options-flow alerts off X, OCRs the flow card in each post, and paper-trades the ones that pass a conviction check and risk gate on Alpaca, with automatic exits. A shadow scorecard tests whether the account is worth following.',
+    stack: ['Python', 'X API', 'Alpaca API', 'Apple Vision OCR', 'Tesseract', 'SQLite'],
+    link: 'https://github.com/sairam-nagula/twitter-trader',
+  },
+  {
     title: 'FitAI',
     year: 'Mobile app',
     text: 'Fitness app with personalized workout recommendations and an AI chat coach.',
@@ -76,13 +83,6 @@ export const projects = [
     text: 'Real-time deposits, withdrawals and audits across multiple agents using synchronized threads.',
     stack: ['Java'],
     link: 'https://github.com/sairam-nagula/Simulator-with-Synchronized-Multi-Threaded-Operation-',
-  },
-  {
-    title: 'E-Store Java GUI',
-    year: 'Desktop',
-    text: 'Store front with inventory management and real-time transaction handling.',
-    stack: ['Java'],
-    link: 'https://github.com/sairam-nagula/E-Store-Java-GUI',
   },
 ];
 
