@@ -34,8 +34,8 @@ const localBusiness = {
   image: `${SITE}/img/og.jpg`,
   telephone: '+1-210-619-9349',
   email: 'sairamnagulaharshit@gmail.com',
-  address: { '@type': 'PostalAddress', addressLocality: 'Sanford', addressRegion: 'FL', addressCountry: 'US' },
-  areaServed: ['Sanford, FL', 'Lake Mary, FL', 'Orlando, FL', 'Seminole County, FL', 'Central Florida'],
+  address: { '@type': 'PostalAddress', addressLocality: 'Orlando', addressRegion: 'FL', addressCountry: 'US' },
+  areaServed: ['Orlando, FL', 'Sanford, FL', 'Lake Mary, FL', 'Seminole County, FL', 'Central Florida'],
   priceRange: '$$',
   founder: { '@type': 'Person', name: 'Sai Nagula' },
   sameAs: ['https://www.linkedin.com/in/sairamnagula', 'https://github.com/sairam-nagula'],
@@ -47,7 +47,7 @@ const pages = [
     file: 'index.html',
     title: 'Sai Nagula | Websites, Ads & Automations for Central Florida Businesses',
     description:
-      'Sanford-based software engineer building fast websites, Google & Facebook ads and automations for small businesses in Sanford, Lake Mary and Orlando. Fixed prices, you own everything.',
+      'Orlando-based software engineer building fast websites, Google & Facebook ads and automations for small businesses in Orlando, Sanford and Lake Mary. Fixed prices, you own everything.',
     jsonLd: localBusiness,
   },
   {
@@ -55,7 +55,7 @@ const pages = [
     file: 'portfolio/index.html',
     title: 'Sai Nagula | Software & AI Engineer Portfolio',
     description:
-      'Portfolio of Sai Nagula: Digital Product Owner at Margaritaville at Sea, former AI Systems Engineer intern at Northrop Grumman, Georgia Tech M.S. CS (ML) student.',
+      'Portfolio of Sai Nagula: Digital Product Analyst at Margaritaville at Sea, former AI Systems Engineer intern at Northrop Grumman, Georgia Tech M.S. CS (ML) student.',
     jsonLd: {
       '@context': 'https://schema.org',
       '@type': 'Person',

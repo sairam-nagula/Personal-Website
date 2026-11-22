@@ -1,6 +1,6 @@
 export const experience = [
   {
-    role: 'Digital Product Owner',
+    role: 'Digital Product Analyst',
     org: 'Margaritaville at Sea',
     place: 'Orlando, FL',
     dates: 'Mar 2025 – Present',
@@ -37,13 +37,6 @@ export const experience = [
     place: '',
     dates: 'Nov 2024 – Present',
     points: ['Designed a website that increased outreach by 50% and improved communications for 40+ members.'],
-  },
-  {
-    role: 'Trainer & Barista',
-    org: 'Starbucks Coffee Company',
-    place: '',
-    dates: 'Mar 2022 – Jan 2024',
-    points: ['Trained new hires and kept service fast and friendly in a high-volume store.'],
   },
 ];
 

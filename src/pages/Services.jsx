@@ -41,7 +41,7 @@ function CodeCard() {
       <pre className="overflow-x-auto px-5 py-4 text-zinc-300">
         <code>
           <span className="text-lilac-300">const</span> sai = {'{'}
-          {'\n'}  based: <span className="text-coral-300">"Sanford, FL"</span>,
+          {'\n'}  based: <span className="text-coral-300">"Orlando, FL"</span>,
           {'\n'}  builds: [<span className="text-coral-300">"websites"</span>, <span className="text-coral-300">"ads"</span>,
           {'\n'}           <span className="text-coral-300">"automations"</span>],
           {'\n'}  background: <span className="text-coral-300">"AI engineer"</span>,
@@ -84,7 +84,7 @@ function Hero() {
               className="mt-1 h-14 w-14 shrink-0 rounded-full border-2 border-coral-400/60 object-cover"
             />
             <p className="text-lg leading-relaxed text-zinc-400 sm:text-xl">
-              I’m Sai, a software engineer based in Sanford. I build fast websites, run your Google & Facebook ads and
+              I’m Sai, a software engineer based in Orlando, Florida. I build fast websites, run your Google & Facebook ads and
               automate the busywork, so more customers find you and call.
             </p>
           </div>
@@ -289,8 +289,8 @@ function About() {
           <h2 className="text-3xl font-bold tracking-tight text-white sm:text-4xl">Hey, I’m Sai.</h2>
           <div className="mt-5 space-y-4 text-lg leading-relaxed text-zinc-400">
             <p>
-              I’m a Sanford local: Seminole High grad, UCF Computer Science, and now working on my Master’s in Machine
-              Learning at Georgia Tech. By day I’m a Digital Product Owner at a cruise line. Before that I built AI
+              I’m based in Orlando, Florida. Seminole High grad, UCF Computer Science, and now working on my Master’s in Machine
+              Learning at Georgia Tech. By day I’m a Digital Product Analyst at a cruise line. Before that I built AI
               systems at Northrop Grumman.
             </p>
             <p>
@@ -300,7 +300,7 @@ function About() {
             </p>
           </div>
           <div className="mt-6 flex flex-wrap gap-2">
-            {['Based in Sanford', 'Meets in person', 'Answers his own phone'].map((t) => (
+            {['Based in Orlando', 'Meets in person', 'Answers his own phone'].map((t) => (
               <span key={t} className="chip">
                 {t}
               </span>

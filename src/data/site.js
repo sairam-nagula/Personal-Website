@@ -5,8 +5,8 @@ export const site = {
   email: 'sairamnagulaharshit@gmail.com',
   phone: '(210) 619-9349',
   phoneHref: '+12106199349',
-  location: 'Sanford, FL',
-  serviceArea: 'Lake Mary, Orlando & all of Central Florida',
+  location: 'Orlando, FL',
+  serviceArea: 'Sanford, Lake Mary & all of Central Florida',
   availability: 'Taking 2 new local projects this month',
   replyTime: 'within 24 hours',
   linkedin: 'https://www.linkedin.com/in/sairamnagula',
@@ -18,7 +18,7 @@ export const site = {
 
 export const credentials = [
   { label: 'AI Systems Engineer', org: 'Northrop Grumman' },
-  { label: 'Digital Product Owner', org: 'a Florida cruise line' },
+  { label: 'Digital Product Analyst', org: 'a Florida cruise line' },
   { label: 'B.S. Computer Science', org: 'UCF' },
   { label: 'M.S. Computer Science (ML)', org: 'Georgia Tech, in progress' },
 ];
@@ -130,8 +130,8 @@ export const faqs = [
     a: 'Many local businesses start with a few hundred dollars a month. We start small, track every call and form, and only scale what works.',
   },
   {
-    q: 'Do you only work in Sanford?',
-    a: 'I’m based in Sanford and happy to meet in person around Seminole County. I work with businesses anywhere in Florida.',
+    q: 'Do you only work in Orlando?',
+    a: 'I’m based in Orlando and happy to meet in person anywhere in Central Florida. I also work remotely with businesses across Florida.',
   },
   {
     q: 'What does the care plan include?',

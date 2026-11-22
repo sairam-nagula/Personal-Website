@@ -22,7 +22,7 @@ function Intro() {
             <span className="text-gradient">Software & AI engineer.</span>
           </h1>
           <p className="mt-6 max-w-2xl text-lg leading-relaxed text-zinc-400 sm:text-xl">
-            Digital Product Owner at Margaritaville at Sea, former AI Systems Engineer intern at Northrop Grumman, and
+            Digital Product Analyst at Margaritaville at Sea, former AI Systems Engineer intern at Northrop Grumman, and
             M.S. Computer Science (Machine Learning) student at Georgia Tech. I build data pipelines, LLM systems and
             products people actually use.
           </p>
