@@ -2,16 +2,79 @@
 @tailwind components;
 @tailwind utilities;
 
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-ink-950 font-sans text-zinc-300 antialiased;
+  }
+  ::selection {
+    @apply bg-coral-500/30 text-white;
+  }
+  :focus-visible {
+    @apply outline-none ring-2 ring-coral-400 ring-offset-2 ring-offset-ink-950;
+  }
+  [id] {
+    scroll-margin-top: 5rem;
+  }
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+@layer components {
+  /* Faint blueprint grid, fading out toward the bottom */
+  .bg-grid {
+    background-image:
+      linear-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+    background-size: 56px 56px;
+    -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 55%, transparent 100%);
+    mask-image: linear-gradient(to bottom, #000 0%, #000 55%, transparent 100%);
+  }
+  /* Soft colored light, drawn with gradients (cheaper than blur filters) */
+  .glow-lilac {
+    background: radial-gradient(closest-side, rgba(167, 139, 250, 0.22), transparent);
+  }
+  .glow-coral {
+    background: radial-gradient(closest-side, rgba(255, 122, 89, 0.2), transparent);
+  }
+  .glow-mint {
+    background: radial-gradient(closest-side, rgba(110, 231, 183, 0.14), transparent);
+  }
+  .text-gradient {
+    @apply bg-gradient-to-r from-lilac-300 via-[#f3a6c8] to-coral-400 bg-clip-text text-transparent;
+  }
+  .card {
+    @apply rounded-2xl border border-white/10 bg-white/[0.03];
+  }
+  .chip {
+    @apply inline-flex items-center rounded-full border border-white/10 bg-white/[0.04] px-2.5 py-1 font-mono text-xs text-zinc-300;
+  }
+  .btn {
+    @apply inline-flex min-h-[48px] items-center justify-center gap-2 rounded-xl px-5 py-3 text-base font-semibold transition-colors;
+  }
+  .btn-primary {
+    @apply btn bg-coral-500 text-ink-950 hover:bg-coral-400;
+  }
+  .btn-ghost {
+    @apply btn border border-white/15 text-white hover:border-white/30 hover:bg-white/5;
+  }
+  .eyebrow {
+    @apply font-mono text-sm text-zinc-400;
+  }
+  .field {
+    @apply w-full rounded-xl border border-white/10 bg-ink-900 px-4 py-3 text-base text-white placeholder:text-zinc-500 focus:border-coral-400/60;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
 }
