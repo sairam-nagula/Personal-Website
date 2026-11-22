@@ -290,8 +290,7 @@ function About() {
           <div className="mt-5 space-y-4 text-lg leading-relaxed text-zinc-400">
             <p>
               I’m based in Orlando, Florida. Seminole High grad, UCF Computer Science, and now working on my Master’s in Machine
-              Learning at Georgia Tech. By day I’m a Digital Product Analyst at a cruise line. Before that I built AI
-              systems at Northrop Grumman.
+              Learning at Georgia Tech. I’m a data analyst who likes to work on fun projects on the side.
             </p>
             <p>
               I started this because local businesses deserve the same quality tech big companies get, without the
