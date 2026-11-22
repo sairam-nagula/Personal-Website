@@ -36,7 +36,7 @@ export const experience = [
     role: 'Co-Founder & Tech Lead',
     org: 'Engineering Without Borders',
     place: '',
-    dates: 'Nov 2024 – Present',
+    dates: 'Nov 2024 – Dec 2025',
     points: ['Designed a website that increased outreach by 50% and improved communications for 40+ members.'],
   },
 ];
