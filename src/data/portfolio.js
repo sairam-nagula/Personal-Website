@@ -109,7 +109,13 @@ export const education = [
     school: 'Georgia Institute of Technology',
     degree: 'M.S. Computer Science, Machine Learning',
     dates: 'Aug 2026 – Dec 2028 (expected)',
+    logo: { src: '/img/edu/georgia-tech.svg', width: 250, height: 157 },
     coursework: 'ML for Algorithmic Trading, Computer Vision, Big Data Systems & Analytics',
   },
-  { school: 'University of Central Florida', degree: 'B.S. Computer Science', dates: 'Aug 2021 – Dec 2025' },
+  {
+    school: 'University of Central Florida',
+    degree: 'B.S. Computer Science',
+    dates: 'Aug 2021 – Dec 2025',
+    logo: { src: '/img/edu/ucf.svg', width: 250, height: 201 },
+  },
 ];

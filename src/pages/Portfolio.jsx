@@ -1,4 +1,4 @@
-import { Backdrop, Nav, SectionHeader, Footer } from '../components/Layout';
+import { Backdrop, CursorGlow, Nav, SectionHeader, Footer } from '../components/Layout';
 import { IconGithub, IconLinkedin, IconMail } from '../components/Icons';
 import { experience, projects, skills, education } from '../data/portfolio';
 import { site } from '../data/site';
@@ -127,15 +127,28 @@ function Education() {
       <SectionHeader code="// education" title="Education" />
       <div className="grid gap-6 md:grid-cols-2">
         {education.map((e) => (
-          <div key={e.school} className="card p-6">
-            <p className="font-mono text-sm text-zinc-400">{e.dates}</p>
-            <h3 className="mt-1 text-lg font-semibold text-white">{e.school}</h3>
-            <p className="text-zinc-400">{e.degree}</p>
-            {e.coursework && (
-              <p className="mt-3 text-sm leading-relaxed text-zinc-400">
-                <span className="text-zinc-300">Coursework:</span> {e.coursework}
-              </p>
-            )}
+          <div key={e.school} className="card group flex flex-col gap-4 p-6 sm:flex-row sm:gap-5">
+            <span className="flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl bg-white shadow-lg shadow-black/40 transition-transform duration-300 group-hover:-rotate-6 group-hover:scale-105">
+              <img
+                src={e.logo.src}
+                width={e.logo.width}
+                height={e.logo.height}
+                alt=""
+                loading="lazy"
+                decoding="async"
+                className="h-auto w-11"
+              />
+            </span>
+            <div className="min-w-0">
+              <p className="font-mono text-sm text-zinc-400">{e.dates}</p>
+              <h3 className="mt-1 text-lg font-semibold text-white">{e.school}</h3>
+              <p className="text-zinc-400">{e.degree}</p>
+              {e.coursework && (
+                <p className="mt-3 text-sm leading-relaxed text-zinc-400">
+                  <span className="text-zinc-300">Coursework:</span> {e.coursework}
+                </p>
+              )}
+            </div>
           </div>
         ))}
       </div>
@@ -169,6 +182,7 @@ export default function PortfolioPage() {
   return (
     <div className="relative isolate">
       <Backdrop />
+      <CursorGlow />
       <Nav links={links} />
       <main>
         <Intro />

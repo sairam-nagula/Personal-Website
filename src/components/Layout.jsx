@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { site } from '../data/site';
 import { IconMenu, IconClose, IconGithub, IconLinkedin, IconMail } from './Icons';
 
@@ -11,6 +11,58 @@ export function Backdrop() {
       <div className="glow-mint absolute left-1/3 top-[520px] h-[420px] w-[420px]" />
     </div>
   );
+}
+
+// A soft glow that trails the mouse on desktop, so the page keeps its color
+// below the hero. Off on touch screens and for people who prefer less motion.
+export function CursorGlow() {
+  const ref = useRef(null);
+
+  useEffect(() => {
+    const el = ref.current;
+    const mouse = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+    const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!el || !mouse || calm) return;
+
+    let x = 0;
+    let y = 0;
+    let targetX = 0;
+    let targetY = 0;
+    let frame = 0;
+    let placed = false;
+
+    // Ease toward the pointer so the glow trails slightly behind it.
+    const tick = () => {
+      x += (targetX - x) * 0.18;
+      y += (targetY - y) * 0.18;
+      el.style.transform = `translate3d(${x}px, ${y}px, 0)`;
+      frame = Math.abs(targetX - x) + Math.abs(targetY - y) > 0.5 ? requestAnimationFrame(tick) : 0;
+    };
+    const onMove = (e) => {
+      targetX = e.clientX;
+      targetY = e.clientY;
+      if (!placed) {
+        x = targetX;
+        y = targetY;
+        placed = true;
+      }
+      el.style.opacity = '1';
+      if (!frame) frame = requestAnimationFrame(tick);
+    };
+    const onLeave = () => {
+      el.style.opacity = '0';
+    };
+
+    window.addEventListener('pointermove', onMove, { passive: true });
+    document.documentElement.addEventListener('mouseleave', onLeave);
+    return () => {
+      window.removeEventListener('pointermove', onMove);
+      document.documentElement.removeEventListener('mouseleave', onLeave);
+      cancelAnimationFrame(frame);
+    };
+  }, []);
+
+  return <div ref={ref} className="cursor-glow" aria-hidden="true" />;
 }
 
 export function Nav({ links }) {
