@@ -44,11 +44,11 @@
   /* Follows the mouse (see CursorGlow); centered on the pointer via translate */
   .cursor-glow {
     position: fixed;
-    left: -360px;
-    top: -360px;
+    left: -270px;
+    top: -270px;
     z-index: -10;
-    width: 720px;
-    height: 720px;
+    width: 540px;
+    height: 540px;
     pointer-events: none;
     opacity: 0;
     transition: opacity 0.5s ease;
