@@ -128,7 +128,7 @@ function Education() {
       <div className="grid gap-6 md:grid-cols-2">
         {education.map((e) => (
           <div key={e.school} className="card group flex flex-col gap-4 p-6 sm:flex-row sm:gap-5">
-            <span className="flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl bg-white shadow-lg shadow-black/40 transition-transform duration-300 group-hover:-rotate-6 group-hover:scale-105">
+            <span className="flex h-16 w-16 shrink-0 items-center justify-center transition-transform duration-300 group-hover:-rotate-6 group-hover:scale-110">
               <img
                 src={e.logo.src}
                 width={e.logo.width}
@@ -136,7 +136,7 @@ function Education() {
                 alt=""
                 loading="lazy"
                 decoding="async"
-                className="h-auto w-11"
+                className="h-auto w-14 drop-shadow-[0_4px_12px_rgba(0,0,0,0.5)]"
               />
             </span>
             <div className="min-w-0">
