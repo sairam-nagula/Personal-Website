@@ -18,11 +18,8 @@ function Intro() {
           <p className="eyebrow mb-4">// portfolio.js</p>
           <h1 className="text-[2.5rem] font-bold leading-[1.08] tracking-tight text-white sm:text-6xl">
             Sai Nagula<span className="text-coral-500">.</span>
-            <br />
-            <span className="text-gradient">Software & AI engineer.</span>
           </h1>
           <p className="mt-6 max-w-2xl text-lg leading-relaxed text-zinc-400 sm:text-xl">
-            Digital Product Analyst at Margaritaville at Sea, former AI Systems Engineer intern at Northrop Grumman, and
             M.S. Computer Science (Machine Learning) student at Georgia Tech.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
@@ -53,20 +50,33 @@ function Intro() {
   );
 }
 
+// Stands in for an organization name. The text underneath is a fixed
+// placeholder, so the real name never reaches the page.
+function HiddenOrg() {
+  return (
+    <>
+      <span className="select-none text-zinc-100 blur-[5px]" aria-hidden="true">
+        Company name
+      </span>
+      <span className="sr-only">company name hidden</span>
+    </>
+  );
+}
+
 function Experience() {
   return (
     <section id="experience" className="mx-auto max-w-6xl px-5 py-16 sm:py-20">
       <SectionHeader code="// career.timeline()" title="Experience" />
       <ol className="relative space-y-10 border-l border-white/10 pl-6 sm:pl-8">
         {experience.map((e) => (
-          <li key={e.role + e.org} className="relative">
+          <li key={e.role + e.dates} className="relative">
             <span
               className="absolute -left-[31px] top-1.5 h-3.5 w-3.5 rounded-full border-2 border-ink-950 bg-coral-500 sm:-left-[39px]"
               aria-hidden="true"
             />
             <p className="font-mono text-sm text-zinc-400">{e.dates}</p>
             <h3 className="mt-1 text-xl font-semibold text-white">
-              {e.role} <span className="font-normal text-zinc-400">· {e.org}</span>
+              {e.role} <span className="font-normal text-zinc-400">· {e.org || <HiddenOrg />}</span>
             </h3>
             {e.place && <p className="text-sm text-zinc-400">{e.place}</p>}
             <ul className="mt-3 max-w-3xl space-y-2">

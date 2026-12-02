@@ -27,16 +27,15 @@ const fontPreload = font
   : '';
 
 const url = `${SITE}/`;
-const title = 'Sai Nagula | Software & AI Engineer';
+const title = 'Sai Nagula | M.S. Computer Science (Machine Learning), Georgia Tech';
 const description =
-  'Portfolio of Sai Nagula: Digital Product Analyst at Margaritaville at Sea, former AI Systems Engineer intern at Northrop Grumman, Georgia Tech M.S. CS (ML) student.';
+  'Portfolio of Sai Nagula: M.S. Computer Science (Machine Learning) student at Georgia Tech. Experience, projects and skills.';
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'Person',
   name: 'Sai Nagula',
   url,
   image: `${SITE}/img/og.jpg`,
-  jobTitle: 'Software & AI Engineer',
   sameAs: ['https://www.linkedin.com/in/sairamnagula', 'https://github.com/sairam-nagula'],
 };
 

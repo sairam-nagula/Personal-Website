@@ -1,7 +1,9 @@
+// Employer names are left out on purpose. The page shows a blurred
+// placeholder instead, so the names are not in the page source either.
+// Only the student club keeps its name.
 export const experience = [
   {
     role: 'Digital Product Analyst',
-    org: 'Margaritaville at Sea',
     place: 'Orlando, FL',
     dates: 'Mar 2025 – Present',
     points: [
@@ -13,7 +15,6 @@ export const experience = [
   },
   {
     role: 'AI Systems Engineer Intern',
-    org: 'Northrop Grumman',
     place: 'Orlando, FL',
     dates: 'Aug 2024 – Apr 2025',
     points: [
@@ -24,7 +25,6 @@ export const experience = [
   },
   {
     role: 'Software Development Intern',
-    org: 'ChaTeck, Inc.',
     place: 'Tampa, FL',
     dates: 'Apr 2024 – Jun 2024',
     points: [
@@ -34,7 +34,7 @@ export const experience = [
   },
   {
     role: 'Co-Founder & Tech Lead',
-    org: 'Engineering Without Borders',
+    org: 'Engineering Without Borders, UCF (student-run club)',
     place: '',
     dates: 'Nov 2024 – Dec 2025',
     points: ['Designed a website that increased outreach by 50% and improved communications for 40+ members.'],

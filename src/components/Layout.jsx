@@ -142,7 +142,7 @@ export function Footer() {
           <p className="text-base font-semibold text-white">
             Sai Nagula<span className="text-coral-500">.</span>
           </p>
-          <p className="mt-1">Software & AI engineer · {site.location}</p>
+          <p className="mt-1">M.S. CS (Machine Learning) student, Georgia Tech · {site.location}</p>
         </div>
         <div className="flex items-center gap-2">
           {footerLinks.map(({ href, label, Icon, external }) => (
